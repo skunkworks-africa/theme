@@ -2,7 +2,7 @@
   "schema": 1,
   "authority": "skunkworks-africa/theme",
   "reference": "skunkworks-africa/www",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "countries": [
     {
       "code": "AU",
@@ -10,7 +10,7 @@
       "owner": "skunkworks-aus",
       "repository": "skunkworks-aus/www",
       "locale": "en-AU",
-      "canonical": "https://www.skunkworksau.com.au/",
+      "canonical": "https://www.skunkworksau.com/",
       "headerLabel": "Australia",
       "themeMode": "corporate",
       "domainMigration": "https://www.skunkworksau.au/ pending verified DNS/HTTPS"
@@ -64,7 +64,7 @@
       "owner": "skunkworks-swaziland",
       "repository": "skunkworks-swaziland/www",
       "locale": "en-SZ",
-      "canonical": "https://skunkworks-swaziland.github.io/www/",
+      "canonical": "https://www.skunkworkssz.com/",
       "headerLabel": "Swaziland",
       "themeMode": "corporate"
     },
