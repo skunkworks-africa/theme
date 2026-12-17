@@ -4,12 +4,12 @@ This inventory is derived from accessible GitHub installations as of 2026-10-30.
 
 | Country | GitHub repository | Canonical currently configured | Shared theme sync |
 |---|---|---|---|
-| Australia | [skunkworks-aus/www](https://github.com/skunkworks-aus/www) | https://www.skunkworksau.com.au/ | corporate |
+| Australia | [skunkworks-aus/www](https://github.com/skunkworks-aus/www) | https://www.skunkworksau.com/ | corporate |
 | Cameroon | [skunkworks-cameroon/www](https://github.com/skunkworks-cameroon/www) | https://skunkworks-cameroon.github.io/www/ | corporate |
 | Malawi | [skunkworks-malawi/www](https://github.com/skunkworks-malawi/www) | https://skunkworks.mw/ | corporate |
 | Nigeria | [skunkworks-nigeria/www](https://github.com/skunkworks-nigeria/www) | https://skunkworks-nigeria.github.io/www/ | corporate |
 | Portugal | [skunkworks-portugal/www](https://github.com/skunkworks-portugal/www) | https://skunkworks-portugal.github.io/www/ | tokens-only |
-| Eswatini / Swaziland | [skunkworks-swaziland/www](https://github.com/skunkworks-swaziland/www) | https://skunkworks-swaziland.github.io/www/ | corporate |
+| Eswatini / Swaziland | [skunkworks-swaziland/www](https://github.com/skunkworks-swaziland/www) | https://www.skunkworkssz.com/ | corporate |
 | Uganda | [skunkworks-uganda/www](https://github.com/skunkworks-uganda/www) | https://www.skunkworks.ug/ | corporate |
 | United States | [skunkworks-usa/www](https://github.com/skunkworks-usa/www) | https://skunkworksus.com/ | corporate |
 
@@ -29,4 +29,6 @@ All countries run `.github/workflows/sync-skunkworks-theme.yml` on Mondays at 05
 Known separate expansion interests without a corresponding accessible country organisation include Botswana, Rwanda and Mexico; do **not** represent these as deployed country sites.
 
 ## Operational exception
-Australia is currently configured on `www.skunkworksau.com.au`. Requested `www.skunkworksau.au` must not replace the live CNAME until DNS/HTTPS and redirects are ready. See https://github.com/skunkworks-aus/www/issues/2.
+Australia is currently configured on `www.skunkworksau.com`, verified by the repository CNAME and live HTTP 200 on 2026-12-17. Requested `www.skunkworksau.au` must not replace the live CNAME until DNS/HTTPS and redirects are ready. See https://github.com/skunkworks-aus/www/issues/2.
+
+Eswatini currently serves `www.skunkworkssz.com` with HTTP 200; the GitHub Pages alias redirects there. The `.sz` domain failed DNS resolution. Deploy the matching canonical metadata correction in the country repository before merging this registry update. Malawi remains monitored at `skunkworks.mw` and requires authoritative DNS repair; see [Malawi issue #4](https://github.com/skunkworks-malawi/www/issues/4).
